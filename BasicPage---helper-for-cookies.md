@@ -1,0 +1,1 @@
+Inherited from Page in webforms to provide easy instrumets for getting cookies and used to get user data
